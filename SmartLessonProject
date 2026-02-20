@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <title>Smart Lesson</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+    }
+
+    .ai-box {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      margin-top: 20px;
+      justify-content: center;
+    }
+
+    .ai-box img {
+      width: 50px;
+      height: 50px;
+    }
+
+    .ai-text {
+      max-width: 400px;
+      text-align: left;
+      background: #f3f3f3;
+      padding: 10px;
+      border-radius: 10px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <h1>Smart Lesson</h1>
+  <p>Ne öğrenmek istiyorsun?</p>
+
+  <input id="konu" placeholder="Örn: Kesirler">
+  <br><br>
+
+  <button onclick="anlat()">Anlat</button>
+
+  <div id="sonuc"></div>
+
+  <script>
+    function anlat() {
+      var konu = document.getElementById("konu").value;
+
+      document.getElementById("sonuc").innerHTML = `
+        <div class="ai-box">
+          <img src="logo.png" alt="Smart Lesson Logo">
+          <div class="ai-text">
+            <b>${konu}</b> konusu Smart Lesson yapay zekası tarafından anlatılıyor.<br><br>
+            Kısa örnekler, açıklayıcı anlatım ve isteğe bağlı mini test hazırlanıyor.
+          </div>
+        </div>
+      `;
+    }
+  </script>
+
+</body>
+</html>
